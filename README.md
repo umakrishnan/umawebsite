@@ -4,10 +4,10 @@ A simple, two-page static site. No build step, no dependencies — just HTML, CS
 and a few lines of vanilla JS.
 
 ```
-index.html      Home: hero, bio, skills (3 roles), highlights, contact
-resume.html     Resume: scroll-reveal Berkeley highlights + full layout
+index.html      Home: hero, bio, services, projects, highlights, contact
+resume.html     Resume: full layout, prints cleanly
 css/styles.css  All styling + the purple theme (edit colors at the top)
-js/main.js      Scroll-reveal + current year (the only JS)
+js/main.js      Current year in the footer (the only JS)
 assets/         Put your headshot.jpg here
 ```
 
