@@ -225,11 +225,15 @@ h1, h2, .display {
 }
 
 /* ------------------------------ Print ------------------------------ */
+@page { margin: 14mm; }
 @media print {
+  html { font-size: 12px; }
+  body { font-size: 12.5px; line-height: 1.45; background: #fff; }
   .nav, .foot { display: none; }
   .resume-hero { padding: 24px 0; }
   .resume-body { padding: 24px 0; }
-  .res-section { margin-bottom: 28px; }
+  .res-section { margin-bottom: 20px; }
+  .res-section > h2, .res-entry { margin-bottom: 12px; }
   .res-section > h2, .row { break-after: avoid; }
   .res-entry, .skill-row { break-inside: avoid; }
 }
