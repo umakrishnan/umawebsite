@@ -219,6 +219,10 @@ h1, h2, .display {
   .project.featured { padding: 28px; gap: 24px; }
   .hero { padding: 40px 0 56px; }
 }
+@media (max-width: 480px) {
+  .nav-inner { padding: 14px 16px; }
+  .nav-links a { margin-left: 2px; padding: 8px 11px; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
